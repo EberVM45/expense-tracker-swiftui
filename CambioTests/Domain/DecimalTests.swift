@@ -17,10 +17,10 @@ final class DecimalTests: XCTestCase {
         XCTAssertEqual(valueD, value)
     }
     
-    
+    //0.1 coincide por casualidad; 1234.56 no
     func test_decimal_areNotSameValue() throws {
         let valueD = Decimal(1234.56)
-        let  value = try XCTUnwrap(Decimal(string: "1234.5645454545454"))
+        let  value = try XCTUnwrap(Decimal(string: "1234.559999999"))
         
         XCTAssertNotEqual(valueD, value)
     }
