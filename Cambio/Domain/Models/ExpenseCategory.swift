@@ -5,7 +5,7 @@
 //  Created by Eber Hazael Villalpando Milan on 12/12/26.
 //
 
-enum ExpenseCategory: String, CaseIterable{
+enum ExpenseCategory: String, CaseIterable {
     case food
     case health
     case transportation
@@ -14,7 +14,7 @@ enum ExpenseCategory: String, CaseIterable{
     case miscellaneous
     
     var displayName: String {
-        switch self{
+        switch self {
         case .clothing: return "Ropa"
         case .entertainment: return "Entretenimiento"
         case .food: return "Comida"
@@ -24,9 +24,9 @@ enum ExpenseCategory: String, CaseIterable{
         }
     }
     
-    var symbolName: String{
+    var symbolName: String {
         switch self {
-        case .food : return "cart.fill"
+        case .food: return "cart.fill"
         case .health: return "pills.fill"
         case .transportation: return "car.fill"
         case .entertainment: return "music.note"
